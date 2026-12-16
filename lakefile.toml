@@ -1,0 +1,5 @@
+name = "ncg2dlut_spec"
+defaultTargets = ["NCG2DLUT"]
+
+[[lean_lib]]
+name = "NCG2DLUT"
